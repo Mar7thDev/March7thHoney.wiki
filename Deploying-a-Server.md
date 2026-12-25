@@ -10,7 +10,7 @@ This page is for hosts who run March7thHoney for other players. To play on your 
 | CI build artifacts `March7thHoney-win-x64`, `March7thHoney-linux-x64`, `March7thHoney-linux-arm64` | Windows, Linux | Not included | Self-contained builds of `main` |
 | From source | Windows, Linux, macOS on x64 and arm64 | Not included | Needs the .NET SDK 10 (10.0.100 or later) and Git |
 
-Use a server release that targets the same client as your players; each release lists its target client. March7thHoney 1.4.0 targets the 4.8.51 (`OSBETAWin4.8.51`) client; 1.3.1 and 1.3.2 target 4.7.51 (`OSBETAWin4.7.51`).
+Use a server release that targets the same client as your players; each release lists its target client. March7thHoney 1.4.0 and 1.4.1 target the 4.8.51 (`OSBETAWin4.8.51`) client; 1.3.1 and 1.3.2 target 4.7.51 (`OSBETAWin4.7.51`).
 
 ## Run from source
 
@@ -55,7 +55,7 @@ Players connect with CyreneLauncher: **Settings** → **Server** → **Custom UR
 ## Accounts
 
 - Players register at `http://<your address>:21000/login-platform/register.html`. Registration is on by default (`ServerOption.Auth.EnableRegistration`).
-- `ServerOption.AutoCreateUser` (off by default) creates a missing account at login and skips email verification. Leave it off on a public server.
+- `ServerOption.AutoCreateUser` (off by default) creates a missing account at login, unless `RequireEmailCodeForRegistration` is on. A server whose public address is `127.0.0.1` or `localhost` always does so, from 1.4.1 on. Leave it off on a public server.
 - To provision accounts from your own website, see the [web account API](https://github.com/Mar7thDev/March7thHoney/blob/main/docs/api/web-account-api.md).
 
 ## Admin panel

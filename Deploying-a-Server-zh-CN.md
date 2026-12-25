@@ -10,7 +10,7 @@
 | CI 构建产物 `March7thHoney-win-x64`、`March7thHoney-linux-x64`、`March7thHoney-linux-arm64` | Windows、Linux | 不包含 | `main` 分支的自包含构建 |
 | 从源码运行 | Windows、Linux、macOS（x64 与 arm64） | 不包含 | 需要 .NET SDK 10（10.0.100 或更高）和 Git |
 
-请使用与玩家客户端相同目标版本的服务端；每个发布版都注明了目标客户端。March7thHoney 1.4.0 面向 4.8.51（`OSBETAWin4.8.51`）客户端，1.3.1 和 1.3.2 面向 4.7.51（`OSBETAWin4.7.51`）客户端。
+请使用与玩家客户端相同目标版本的服务端；每个发布版都注明了目标客户端。March7thHoney 1.4.0 和 1.4.1 面向 4.8.51（`OSBETAWin4.8.51`）客户端，1.3.1 和 1.3.2 面向 4.7.51（`OSBETAWin4.7.51`）客户端。
 
 ## 从源码运行
 
@@ -55,7 +55,7 @@ dotnet run --project Program/Program.csproj
 ## 账号
 
 - 玩家在 `http://<你的地址>:21000/login-platform/register.html` 注册。注册默认开启（`ServerOption.Auth.EnableRegistration`）。
-- `ServerOption.AutoCreateUser`（默认关闭）会在登录时自动创建不存在的账号，并跳过邮箱验证。公开服务器请保持关闭。
+- `ServerOption.AutoCreateUser`（默认关闭）会在登录时自动创建不存在的账号，但开启 `RequireEmailCodeForRegistration` 时不会。从 1.4.1 起，对外地址为 `127.0.0.1` 或 `localhost` 的服务端始终会自动创建。公开服务器请保持关闭。
 - 如需由自己的网站开通账号，请参阅[网站游戏账号接口](https://github.com/Mar7thDev/March7thHoney/blob/main/docs/api/web-account-api.zh-CN.md)。
 
 ## 管理后台

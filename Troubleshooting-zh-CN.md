@@ -6,7 +6,7 @@
 
 ## 客户端更新后游戏无法启动、立即退出或无法登录
 
-请确认启动器和服务端都与客户端匹配。March7thHoney 1.4.0 只支持 4.8.51 客户端（`OSBETAWin4.8.51`），4.7.51 客户端要用 March7thHoney 1.3.2。1.2.4 及更早的启动器与 4.7.51 及之后的客户端不兼容，最新版启动器也不再支持 4.7 及更早的客户端。见[版本兼容性](Home-zh-CN#版本兼容性)。
+请确认启动器和服务端都与客户端匹配。March7thHoney 1.4.0 及更高版本只支持 4.8.51 客户端（`OSBETAWin4.8.51`），4.7.51 客户端要用 March7thHoney 1.3.2。1.2.4 及更早的启动器与 4.7.51 及之后的客户端不兼容，最新版启动器也不再支持 4.7 及更早的客户端。见[版本兼容性](Home-zh-CN#版本兼容性)。
 
 ## “本地端未就绪”
 
@@ -14,7 +14,7 @@
 
 ## 账号不存在
 
-自动建号默认关闭。请在服务端运行时打开 <http://localhost:21000/login-platform/register.html> 注册，或在 `server\Config.json` 中把 `ServerOption.AutoCreateUser` 设为 `true` 后重启服务端。见[注册账号](Playing-with-CyreneLauncher-zh-CN#注册账号)。
+本地服务端从 1.4.1 起会在首次登录时自动创建账号，请在启动器的**设置**中更新。旧版服务端请在运行时打开 <http://localhost:21000/login-platform/register.html> 注册。连接别人的服务器时，请使用该服务器的注册页。见[注册账号](Playing-with-CyreneLauncher-zh-CN#注册账号)。
 
 ## 每次登录都提示 -202“Invalid login data”
 

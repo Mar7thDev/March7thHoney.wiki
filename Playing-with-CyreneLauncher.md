@@ -9,7 +9,7 @@ English | [简体中文](Playing-with-CyreneLauncher-zh-CN)
 
 ## Version compatibility
 
-- For the 4.8.51 client (`OSBETAWin4.8.51`, the 5.0 beta), use CyreneLauncher 1.3.0 or later with March7thHoney 1.4.0.
+- For the 4.8.51 client (`OSBETAWin4.8.51`, the 5.0 beta), use CyreneLauncher 1.3.0 or later with March7thHoney 1.4.1.
 - For the 4.7.51 client (`OSBETAWin4.7.51`, the 4.8 beta), use CyreneLauncher 1.2.5 or later with [March7thHoney 1.3.2](https://github.com/Mar7thDev/March7thHoney/releases/tag/v1.3.2). The launcher downloads the latest server, which no longer accepts this client: extract 1.3.2 into the `server` folder yourself and answer **No** when the launcher offers an update.
 - Launchers 1.2.4 and earlier are not compatible with 4.7.51 and later clients.
 - The latest launcher no longer supports 4.7 or earlier clients.
@@ -25,13 +25,10 @@ English | [简体中文](Playing-with-CyreneLauncher-zh-CN)
 
 ## Create an account
 
-Automatic account creation is off by default, so register once before your first login:
-
 1. Click **Start Game**. The launcher first starts the server in its own console window, then the game.
-2. While the server is running, open <http://localhost:21000/login-platform/register.html> in a browser and register a username and password.
-3. Log in to the game with that account.
+2. Log in to the game with any username and password. The local server creates the account at the first login. Use the same username and password from then on.
 
-If you would rather have an account created the first time you log in, close the server console window, open `server\Config.json`, set `ServerOption.AutoCreateUser` to `true` and start the game again.
+You can also register in a browser at <http://localhost:21000/login-platform/register.html> while the server is running. Servers before 1.4.1 need this step, because they do not create accounts at login. If the page asks for an email code, close the server console window, open `server\Config.json`, set `RequireEmailCodeForRegistration` to `false` and start the game again.
 
 ## Playing
 

@@ -9,7 +9,7 @@
 
 ## 版本兼容性
 
-- 4.8.51 客户端（`OSBETAWin4.8.51`，即 5.0 测试版）：使用 CyreneLauncher 1.3.0 或更高版本，搭配 March7thHoney 1.4.0。
+- 4.8.51 客户端（`OSBETAWin4.8.51`，即 5.0 测试版）：使用 CyreneLauncher 1.3.0 或更高版本，搭配 March7thHoney 1.4.1。
 - 4.7.51 客户端（`OSBETAWin4.7.51`，即 4.8 测试版）：使用 CyreneLauncher 1.2.5 或更高版本，搭配 [March7thHoney 1.3.2](https://github.com/Mar7thDev/March7thHoney/releases/tag/v1.3.2)。启动器下载的是最新服务端，已不支持这个客户端：请自行把 1.3.2 解压到 `server` 文件夹，并在启动器询问是否更新时选**否**。
 - 1.2.4 及更早的启动器与 4.7.51 及之后的客户端不兼容。
 - 最新版启动器不再支持 4.7 及更早的客户端。
@@ -25,13 +25,10 @@
 
 ## 注册账号
 
-自动建号默认关闭，首次登录前需要先注册：
-
 1. 点击**开始游戏**。启动器会先在单独的控制台窗口中启动服务端，再启动游戏。
-2. 服务端运行时，用浏览器打开 <http://localhost:21000/login-platform/register.html>，注册用户名和密码。
-3. 在游戏里用这个账号登录。
+2. 在游戏里输入任意账号和密码登录。本地服务端会在首次登录时自动创建账号，之后用同一组账号密码登录即可。
 
-如果希望首次登录时自动创建账号，先关闭服务端控制台窗口，打开 `server\Config.json`，把 `ServerOption.AutoCreateUser` 设为 `true`，再重新开始游戏。
+也可以在服务端运行时，用浏览器打开 <http://localhost:21000/login-platform/register.html> 注册。1.4.1 之前的服务端不会在登录时建号，需要先这样注册。如果注册页要求邮箱验证码，请关闭服务端控制台窗口，打开 `server\Config.json`，把 `RequireEmailCodeForRegistration` 设为 `false`，再重新开始游戏。
 
 ## 游玩
 
