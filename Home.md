@@ -17,13 +17,16 @@ Welcome to the March7thHoney wiki. March7thHoney is a Honkai: Star Rail server w
 
 ## Version compatibility
 
-The game client changed in version 4.7.51 (`OSBETAWin4.7.51`, the 4.8 beta). Make sure the launcher matches your client:
+The launcher and the server must match your game client:
 
 | Game client | CyreneLauncher | March7thHoney server |
 | --- | --- | --- |
-| 4.7.51 (`OSBETAWin4.7.51`) | 1.2.5 or later; use the latest release | 1.3.1 or later; the launcher downloads it for you |
+| 4.8.51 (`OSBETAWin4.8.51`, the 5.0 beta) | 1.3.0 or later | [1.4.0](https://github.com/Mar7thDev/March7thHoney/releases/tag/v1.4.0); the launcher downloads it for you |
+| 4.7.51 (`OSBETAWin4.7.51`, the 4.8 beta) | 1.2.5 or later | [1.3.2](https://github.com/Mar7thDev/March7thHoney/releases/tag/v1.3.2); see the note below |
 
-- Launchers released before this change (1.2.4 and earlier) are not compatible with 4.7.51 and later clients.
+- March7thHoney 1.4.0 uses the 5.0 protocol, so a 4.7.51 client cannot connect to it. To stay on 4.7.51, answer **No** when the launcher offers to update the local server. For a new setup, extract `win-x64.zip` from [1.3.2](https://github.com/Mar7thDev/March7thHoney/releases/tag/v1.3.2) into the launcher's `server` folder yourself.
+- The new 5.0 gameplay and story in 1.4.0 have not been verified on a real client yet.
+- Launchers 1.2.4 and earlier are not compatible with 4.7.51 and later clients.
 - The latest launcher no longer supports 4.7 or earlier clients.
 
 ## Project documentation

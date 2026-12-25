@@ -9,9 +9,9 @@ English | [简体中文](Playing-with-CyreneLauncher-zh-CN)
 
 ## Version compatibility
 
-The game client changed in version 4.7.51 (`OSBETAWin4.7.51`, the 4.8 beta):
-
-- Use CyreneLauncher 1.2.5 or later with 4.7.51 clients; the latest release is recommended. Launchers released before this change (1.2.4 and earlier) are not compatible with 4.7.51 and later clients.
+- For the 4.8.51 client (`OSBETAWin4.8.51`, the 5.0 beta), use CyreneLauncher 1.3.0 or later with March7thHoney 1.4.0.
+- For the 4.7.51 client (`OSBETAWin4.7.51`, the 4.8 beta), use CyreneLauncher 1.2.5 or later with [March7thHoney 1.3.2](https://github.com/Mar7thDev/March7thHoney/releases/tag/v1.3.2). The launcher downloads the latest server, which no longer accepts this client: extract 1.3.2 into the `server` folder yourself and answer **No** when the launcher offers an update.
+- Launchers 1.2.4 and earlier are not compatible with 4.7.51 and later clients.
 - The latest launcher no longer supports 4.7 or earlier clients.
 
 ## First-time setup

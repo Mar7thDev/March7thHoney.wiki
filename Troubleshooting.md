@@ -6,7 +6,7 @@ You selected the official launcher. Use **Change Game Path** in the menu and cho
 
 ## The game does not start, closes at once or cannot log in after a client update
 
-Check that your launcher matches your client. The client changed in 4.7.51 (`OSBETAWin4.7.51`): launchers 1.2.4 and earlier are not compatible with 4.7.51 and later clients, and the latest launcher no longer supports 4.7 or earlier clients. See [Version compatibility](Home#version-compatibility).
+Check that your launcher and server match your client. March7thHoney 1.4.0 accepts only the 4.8.51 client (`OSBETAWin4.8.51`); a 4.7.51 client needs March7thHoney 1.3.2. Launchers 1.2.4 and earlier are not compatible with 4.7.51 and later clients, and the latest launcher no longer supports 4.7 or earlier clients. See [Version compatibility](Home#version-compatibility).
 
 ## "Local server did not become ready"
 
