@@ -21,7 +21,7 @@
 
 | 游戏客户端 | CyreneLauncher | March7thHoney 服务端 |
 | --- | --- | --- |
-| 4.8.51（`OSBETAWin4.8.51`，即 5.0 测试版） | 1.3.0 或更高 | [1.4.1](https://github.com/Mar7thDev/March7thHoney/releases/tag/v1.4.1)，由启动器自动下载 |
+| 4.8.51（`OSBETAWin4.8.51`，即 5.0 测试版） | 1.3.0 或更高 | [1.4.3](https://github.com/Mar7thDev/March7thHoney/releases/tag/v1.4.3)，由启动器自动下载 |
 | 4.7.51（`OSBETAWin4.7.51`，即 4.8 测试版） | 1.2.5 或更高 | [1.3.2](https://github.com/Mar7thDev/March7thHoney/releases/tag/v1.3.2)，见下方说明 |
 
 - March7thHoney 1.4.0 及更高版本使用 5.0 协议，4.7.51 客户端无法连接。要继续使用 4.7.51，请在启动器询问是否更新本地服务端时选**否**；全新安装时，请自行把 [1.3.2](https://github.com/Mar7thDev/March7thHoney/releases/tag/v1.3.2) 的 `win-x64.zip` 解压到启动器的 `server` 文件夹。

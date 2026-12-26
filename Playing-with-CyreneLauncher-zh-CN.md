@@ -9,7 +9,7 @@
 
 ## 版本兼容性
 
-- 4.8.51 客户端（`OSBETAWin4.8.51`，即 5.0 测试版）：使用 CyreneLauncher 1.3.0 或更高版本，搭配 March7thHoney 1.4.1。
+- 4.8.51 客户端（`OSBETAWin4.8.51`，即 5.0 测试版）：使用 CyreneLauncher 1.3.0 或更高版本，搭配 March7thHoney 1.4.3。
 - 4.7.51 客户端（`OSBETAWin4.7.51`，即 4.8 测试版）：使用 CyreneLauncher 1.2.5 或更高版本，搭配 [March7thHoney 1.3.2](https://github.com/Mar7thDev/March7thHoney/releases/tag/v1.3.2)。启动器下载的是最新服务端，已不支持这个客户端：请自行把 1.3.2 解压到 `server` 文件夹，并在启动器询问是否更新时选**否**。
 - 1.2.4 及更早的启动器与 4.7.51 及之后的客户端不兼容。
 - 最新版启动器不再支持 4.7 及更早的客户端。

@@ -10,7 +10,7 @@
 | CI 构建产物 `March7thHoney-win-x64`、`March7thHoney-linux-x64`、`March7thHoney-linux-arm64` | Windows、Linux | 不包含 | `main` 分支的自包含构建 |
 | 从源码运行 | Windows、Linux、macOS（x64 与 arm64） | 不包含 | 需要 .NET SDK 10（10.0.100 或更高）和 Git |
 
-请使用与玩家客户端相同目标版本的服务端；每个发布版都注明了目标客户端。March7thHoney 1.4.0 和 1.4.1 面向 4.8.51（`OSBETAWin4.8.51`）客户端，1.3.1 和 1.3.2 面向 4.7.51（`OSBETAWin4.7.51`）客户端。
+请使用与玩家客户端相同目标版本的服务端；每个发布版都注明了目标客户端。March7thHoney 1.4.0 至 1.4.3 面向 4.8.51（`OSBETAWin4.8.51`）客户端，1.3.1 和 1.3.2 面向 4.7.51（`OSBETAWin4.7.51`）客户端。
 
 ## 从源码运行
 

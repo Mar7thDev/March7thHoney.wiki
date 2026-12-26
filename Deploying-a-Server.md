@@ -10,7 +10,7 @@ This page is for hosts who run March7thHoney for other players. To play on your 
 | CI build artifacts `March7thHoney-win-x64`, `March7thHoney-linux-x64`, `March7thHoney-linux-arm64` | Windows, Linux | Not included | Self-contained builds of `main` |
 | From source | Windows, Linux, macOS on x64 and arm64 | Not included | Needs the .NET SDK 10 (10.0.100 or later) and Git |
 
-Use a server release that targets the same client as your players; each release lists its target client. March7thHoney 1.4.0 and 1.4.1 target the 4.8.51 (`OSBETAWin4.8.51`) client; 1.3.1 and 1.3.2 target 4.7.51 (`OSBETAWin4.7.51`).
+Use a server release that targets the same client as your players; each release lists its target client. March7thHoney 1.4.0 to 1.4.3 target the 4.8.51 (`OSBETAWin4.8.51`) client; 1.3.1 and 1.3.2 target 4.7.51 (`OSBETAWin4.7.51`).
 
 ## Run from source
 
